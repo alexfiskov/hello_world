@@ -1,2 +1,3 @@
 # hello_world
-/// репозиторий предназначен для практики GitHub потока
+
+github education procces
